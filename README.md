@@ -1,10 +1,18 @@
 # Pascal Wong
 
-**AI Engineer · Applied Machine Learning · Agentic Systems**
+**AI Engineer · Forward-Deployed AI Solutions · Agentic Systems**
 
 Based in Macao. MSc in Data Science, University of Macau.
 
 I build AI systems that move beyond conversation: agents that perceive, reason, execute tools and verify their results. My work spans real-time voice interfaces, mobile applications, small-model training and reliable AI-native engineering workflows.
+
+## What I do
+
+- **Specialization:** agentic AI, real-time multimodal systems, LLM post-training and evaluation.
+- **Role:** AI engineering and forward-deployed solution delivery, from problem definition and architecture to implementation, deployment and validation.
+- **Business interface:** translate customer and operational requirements into practical AI solutions, working across business stakeholders and engineering teams.
+
+[Connect on LinkedIn](https://www.linkedin.com/in/pascal-wong-abb77b170/)
 
 ## Featured projects
 
