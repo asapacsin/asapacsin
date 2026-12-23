@@ -19,7 +19,6 @@ I build AI systems that move beyond conversation: agents that perceive, reason, 
 | Project | What it delivers |
 | --- | --- |
 | [NovaDrive — iOS](https://github.com/asapacsin/iOS_Automotive_Voice_Agent) | Bilingual in-car voice assistant with offline wake word, speaker verification, interruption handling, real turn-by-turn navigation and camera-based assistance. Cabin controls are simulated. |
-| [NovaDrive — Android](https://github.com/asapacsin/Android_Automotive_Voice_Agent) | China-first automotive voice agent with typed commands, deterministic safety policies, adapter boundaries and observed-state verification. |
 | [Python Fixer](https://github.com/asapacsin/python-fixer) | Qwen3-0.6B code repair with SFT, LoRA and GRPO. Mean validation pass@1 improved from **6.25% to 54.17%** across three independently trained adapters (32 validation problems). |
 | [AI-native Engineering](https://github.com/asapacsin/ai-native-engineering) | A reusable Python control plane for contract-driven execution, independent review, bounded retries and evidence-backed task verification. |
 | [Visual Trip Planner](https://github.com/asapacsin/travel-agent) | Dify-based travel planning workflow with sourced itineraries, dated events, validated imagery and illustrated Word outputs. The latest sample includes 24 timed stops and 17 source links across seven days. |
