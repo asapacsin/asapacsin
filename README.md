@@ -22,7 +22,7 @@ I build AI systems that move beyond conversation: agents that perceive, reason, 
 | [Python Fixer](https://github.com/asapacsin/python-fixer) | Qwen3-0.6B code repair with SFT, LoRA and GRPO. Mean validation pass@1 improved from **6.25% to 54.17%** across three independently trained adapters (32 validation problems). |
 | [AI-native Engineering](https://github.com/asapacsin/ai-native-engineering) | A reusable Python control plane for contract-driven execution, independent review, bounded retries and evidence-backed task verification. |
 | [Visual Trip Planner](https://github.com/asapacsin/travel-agent) | Dify-based travel planning workflow with sourced itineraries, dated events, validated imagery and illustrated Word outputs. The latest sample includes 24 timed stops and 17 source links across seven days. |
-| [VerifSLM](https://github.com/asapacsin/verif-slm) | Post-training and edge-deployment lab for 0.5B–2B specialist models: SFT warmup, verifiable GRPO (RLVR) with pluggable execution graders (DuckDB, JSON schema), pre-registered ablation logs, and 4-bit ONNX/WebGPU browser serving. |
+| [VerifSLM](https://github.com/asapacsin/VerifSLM) | Post-training and edge-deployment lab for 0.5B–2B specialist models: SFT warmup, verifiable GRPO (RLVR) with pluggable execution graders (DuckDB, JSON schema), pre-registered ablation logs, and 4-bit ONNX/WebGPU browser serving. |
 
 ## Technical focus
 
