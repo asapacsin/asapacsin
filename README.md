@@ -22,6 +22,7 @@ I build AI systems that move beyond conversation: agents that perceive, reason, 
 | [Agent Post-Training Order](https://github.com/Asapacsin/agent-post-training-order) | Multi-turn `Qwen3.5-2B` data-analysis agent post-training with off-policy distillation/SFT (step-level error masking, per-task capping, KL anchor reset), high-signal task filtering and Async GRPO. Accuracy on `SmolDataEnvs eval_verified` (61 unseen tasks × 8 runs) improved from **18.85% to 45.08%** (**+26.23 pts**, 42W/1L/18T; **40.36%** Medium, up to **38.97%** Hard; **91.6%** `submit_answer`, **2,745** tok/ep). |
 | [AI-native Engineering](https://github.com/asapacsin/ai-native-engineering) | A reusable Python control plane for contract-driven execution, independent review, bounded retries and evidence-backed task verification. |
 | [Visual Trip Planner](https://github.com/asapacsin/travel-agent) | Dify-based travel planning workflow with sourced itineraries, dated events, validated imagery and illustrated Word outputs. The latest sample includes 24 timed stops and 17 source links across seven days. |
+| [Portfolio Pilot](https://github.com/Asapacsin/Portfolio-Pilot) | Local investment planner that turns monthly contributions across two currencies into whole-share purchase plans. It accounts for allocation targets, valuation limits, exchange rates and fees, and tracks performance from Excel snapshots. |
 
 
 ## Technical focus
