@@ -23,7 +23,7 @@ I build AI systems that move beyond conversation: agents that perceive, reason, 
 | [AI-native Engineering](https://github.com/asapacsin/ai-native-engineering) | A reusable Python control plane for contract-driven execution, independent review, bounded retries and evidence-backed task verification. |
 | [Visual Trip Planner](https://github.com/asapacsin/travel-agent) | Dify-based travel planning workflow with sourced itineraries, dated events, validated imagery and illustrated Word outputs. The latest sample includes 24 timed stops and 17 source links across seven days. |
 | [Portfolio Pilot](https://github.com/Asapacsin/Portfolio-Pilot) | Local investment planner that turns monthly contributions across two currencies into whole-share purchase plans. It accounts for allocation targets, valuation limits, exchange rates and fees, and tracks performance from Excel snapshots. |
-
+| [LLM Quantization](https://github.com/Asapacsin/llm_quantization) | Reproducible Python benchmarking and experiment pipeline for LLM quantization workflows. Organized with modular experiment configs, automated quantization and evaluation scripts, end-to-end execution, and structured benchmark outputs. |
 
 ## Technical focus
 
